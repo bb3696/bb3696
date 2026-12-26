@@ -1,31 +1,21 @@
-# Hi, I'm Sicheng (Tony) Yang
+# Sicheng (Tony) Yang
 
-Platform and backend engineer focused on enterprise AI automation, developer productivity, distributed systems, and supply-chain platforms.
+**Backend & Platform Engineer** · Irvine, California
 
-## What I work on
+I build Java services and developer tools for teams running APIs and event-driven systems on AWS.
 
-- Building event-driven backend services with Java, Spring Boot, and Kafka
-- Designing reusable AI-assisted engineering workflows and automation
-- Improving cloud delivery, observability, and production troubleshooting
-- Connecting engineering systems, data flows, and business operations
+[Portfolio](https://tonyyang972.com) · [LinkedIn](https://www.linkedin.com/in/syang972/) · [AWS Certified Developer – Associate](https://www.credly.com/badges/60949ad8-07f2-489f-8442-cf50a8a067e9/linked_in_profile)
 
-## Core technologies
+## Engineering experience
 
-- **Backend:** Java 21, Spring Boot, Python, Node.js, REST APIs
-- **Messaging:** Apache Kafka, Confluent, RabbitMQ
-- **Cloud & platform:** AWS, Terraform, Kubernetes, Docker, Harness
-- **Data:** SQL, ETL, PySpark, Pandas
-- **Developer productivity:** GitHub Copilot, reusable agents and skills, spec-driven development
+- **API authorization** — Designed OAuth 2.0 permissions by route and HTTP method and tested tenant isolation across regions.
+- **Event streaming** — Consolidated two Kafka platform services into one Spring Boot application and used traffic data to identify infrastructure to retire.
+- **Cloud operations** — Redesigned how teams issue and renew TLS certificates across AWS regions and checked live certificates during rollout.
 
-## Selected projects
+## Featured project
 
-- [Personal Profile](https://github.com/bb3696/personal-profile) — React, Vite, D3.js, and responsive data visualization
-- [DevSearch](https://github.com/bb3696/devsearchDjangoProject) — Django and Django REST Framework developer community platform deployed on AWS
+### [File Upload Platform](https://github.com/bb3696/file-upload-platform)
 
-## Certification
+I built a Spring Boot API that stores file content in S3 and metadata in DynamoDB. When a new record arrives, a Python Lambda function publishes an SNS notification. Keeping notifications separate lets the API finish the upload without waiting for delivery.
 
-- AWS Certified Developer – Associate
-
-## Connect
-
-[Portfolio](https://tonyyang972.com) · [LinkedIn](https://www.linkedin.com/in/syang972/)
+[Storage service](https://github.com/bb3696/file-upload-platform/blob/main/backend/src/main/java/com/tonyyang/fileuploadlookup/service/FileMetadataService.java) · [API tests](https://github.com/bb3696/file-upload-platform/blob/main/backend/src/test/java/com/tonyyang/fileuploadlookup/controller/FileUploadControllerTest.java) · [Notification handler](https://github.com/bb3696/file-upload-platform/blob/main/backend/lambda/notify_on_upload/handler.py) · [Terraform](https://github.com/bb3696/file-upload-platform/tree/main/terraform)
